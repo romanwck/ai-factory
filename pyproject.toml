@@ -7,7 +7,9 @@ authors = [
     { name = "romanwck", email = "hello@romanwck.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "pydantic>=2.14.4",
+]
 
 [project.scripts]
 ai-factory = "ai_factory:main"
