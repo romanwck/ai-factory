@@ -1,7 +1,13 @@
+from enum import StrEnum
+
 from pydantic import BaseModel, Field, model_validator
 
 from ai_factory.models.criterion import CriterionEvaluation, CriterionName
-from ai_factory.models.status import AssessmentStatus
+
+
+class AssessmentStatus(StrEnum):
+    READY = "READY"
+    NEEDS_INFO = "NEEDS_INFO"
 
 
 class IssueAssessment(BaseModel):

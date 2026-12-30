@@ -1,6 +1,5 @@
-from ai_factory.models.assessment import IssueAssessment
+from ai_factory.models.assessment import AssessmentStatus, IssueAssessment
 from ai_factory.models.criterion import CriterionName, CriterionStatus
-from ai_factory.models.status import AssessmentStatus
 
 MANDATORY_CRITERIA = {
     CriterionName.OBJECTIVE,

@@ -1,12 +1,11 @@
 import pytest
 
-from ai_factory.models.assessment import IssueAssessment
+from ai_factory.models.assessment import AssessmentStatus, IssueAssessment
 from ai_factory.models.criterion import (
     CriterionEvaluation,
     CriterionName,
     CriterionStatus,
 )
-from ai_factory.models.status import AssessmentStatus
 from ai_factory.services.readiness_rules import (
     validate_assessment,
     validate_criterion_statuses,
