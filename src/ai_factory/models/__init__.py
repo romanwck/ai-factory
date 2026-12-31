@@ -4,6 +4,7 @@ from ai_factory.models.criterion import (
     CriterionName,
     CriterionStatus,
 )
+from ai_factory.models.issue import GitHubIssue
 
 __all__ = [
     "AssessmentStatus",
@@ -11,4 +12,5 @@ __all__ = [
     "CriterionEvaluation",
     "CriterionName",
     "CriterionStatus",
+    "GitHubIssue",
 ]
